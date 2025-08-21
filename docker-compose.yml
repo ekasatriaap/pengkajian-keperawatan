@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: postgres
+    container_name: postgressql-pengkajian-keperawatan
+    environment:
+      POSTGRES_PASSWORD: root
+    ports:
+      - "5432:5432"
+    volumes:
+      - pengkajian-keperawatan-db:/var/lib/mysql
+
+volumes:
+  pengkajian-keperawatan-db:
+    name: volume-pengkajian-keperawatan-db
